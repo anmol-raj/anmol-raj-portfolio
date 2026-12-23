@@ -22,6 +22,7 @@ import tyke from "../assets/tyke.png";
 import futor from "../assets/futor.png";
 import tmm from "../assets/tmm.jpeg";
 import varite from "../assets/varite.jpg";
+import hindustantimes from "../assets/hindustantimes.png";
 import ecom from "../assets/ecom-shot.png";
 import fitapp from "../assets/fitshot.png";
 
@@ -132,7 +133,7 @@ const experiences = [
   {
     title: "SDE II",
     company_name: "Hindustan Times - Digital",
-    icon: tyke,
+    icon: hindustantimes,
     iconBg: "#383E56",
     date: "Jan 2024 - Feb 2026",
     points: [
