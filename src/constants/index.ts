@@ -115,24 +115,6 @@ const technologies = [
 
 const experiences = [
   {
-    title: "SDE II",
-    company_name: "Hindustan Times - Digital",
-    icon: tyke,
-    iconBg: "#383E56",
-    date: "Nov 2021 - Present ",
-    points: [
-      "Developed the User Interface of web applications like www.tykeinvest.com, www.tyke.pe & many more using Remix.js(the framework of React.js), Typescript, Html, CSS, and Figma from marketing pages to the dashboard & other internal tools for the teams like admins & finance using React with Material UI.",
-      "Implementing responsive design and ensuring cross-browser compatibility.",
-      "Developed email templates for all the products & integrated other third-party tools for marketing, tracking user behavior & optimized the app accordingly.",
-      "Collaborated with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-      "Collaborated with the design team & developed our own design system for the various products using Storybook, React.js & typescript.Built, tested and deployed scalable web application",
-      "Built and owned a scalable credit score platform for Livemint.com, improving user experience, trust, and data-driven financial decision-making for millions of users.",
-      "Developed reusable budget and financial planning components, streamlining personal finance workflows and enhancing overall product usability.",
-      "Optimized frontend performance and UI quality, consistently achieving strong Lighthouse scores and improving page load times, engagement, and retention.",
-      "Designed and implemented a custom Ads Manager system enabling flexible ad creation, targeting, and management across multiple properties, including HindustanTimes.com.",
-    ],
-  },
-  {
     title: "Full Stack Developer",
     company_name: "Varite Inc",
     icon: backend,
@@ -144,6 +126,24 @@ const experiences = [
       "Utilized React.js for creating dynamic user interfaces, ensuring a seamless user experience.",
       "Implemented backend solutions using Python and FastAPI, contributing to robust system architecture.",
       "Collaborated with cross-functional teams to deliver high-quality software solutions on time and within budget.",
+    ],
+  },
+  {
+    title: "SDE II",
+    company_name: "Hindustan Times - Digital",
+    icon: tyke,
+    iconBg: "#383E56",
+    date: "Jan 2024 - Feb 2026",
+    points: [
+      "Developed the User Interface of web applications like www.tykeinvest.com, www.tyke.pe & many more using Remix.js(the framework of React.js), Typescript, Html, CSS, and Figma from marketing pages to the dashboard & other internal tools for the teams like admins & finance using React with Material UI.",
+      "Implementing responsive design and ensuring cross-browser compatibility.",
+      "Developed email templates for all the products & integrated other third-party tools for marketing, tracking user behavior & optimized the app accordingly.",
+      "Collaborated with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
+      "Collaborated with the design team & developed our own design system for the various products using Storybook, React.js & typescript.Built, tested and deployed scalable web application",
+      "Built and owned a scalable credit score platform for Livemint.com, improving user experience, trust, and data-driven financial decision-making for millions of users.",
+      "Developed reusable budget and financial planning components, streamlining personal finance workflows and enhancing overall product usability.",
+      "Optimized frontend performance and UI quality, consistently achieving strong Lighthouse scores and improving page load times, engagement, and retention.",
+      "Designed and implemented a custom Ads Manager system enabling flexible ad creation, targeting, and management across multiple properties, including HindustanTimes.com.",
     ],
   },
 
