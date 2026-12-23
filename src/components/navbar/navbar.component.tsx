@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import { styles } from "../../styles";
 import { Link } from "react-router-dom";
 import logo from "../../../public/logo.png";
@@ -6,13 +6,8 @@ import { navLinks } from "../../constants";
 import { menu, close } from "../../assets";
 
 const Navbar: React.FC<{}> = ({}) => {
-  useEffect(() => {
-    //  const window =
-    return () => {};
-  }, []);
-
-  const [active, setActive] = useState<String>("");
-  const [toggle, setToggle] = useState<Boolean>(false);
+  const [active, setActive] = useState<string>("");
+  const [toggle, setToggle] = useState<boolean>(false);
   return (
     <nav
       className={`
@@ -28,7 +23,7 @@ const Navbar: React.FC<{}> = ({}) => {
             window.scrollTo(0, 0);
           }}
         >
-          <img src={logo} alt={logo} className="w-9 h-9 object-contain" />
+          <img src={logo} alt="Anmol Raj" className="w-9 h-9 object-contain" />
           <p className="text-white text-[18px] flex gap-2 font-medium cursor-pointer">
             Anmol Raj
             <span className="sm:block hidden">| &nbsp; Fullstack Developer</span>

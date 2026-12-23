@@ -18,8 +18,7 @@ const Hero: React.FC<{}> = ({}) => {
             Hi, I'm <span className="text-[#915EFF]">Anmol</span>
           </h1>
           <p className={`${styles.heroSubText} mt-2 text-white-100`}>
-            I develop user <br className="sm:block hidden" />
-            interfaces and web applications
+            I build full-stack web applications and scalable software solutions
           </p>
         </div>
       </div>

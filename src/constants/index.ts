@@ -41,32 +41,24 @@ export const navLinks = [
 
 const services = [
   {
-    title: "ReactJS Developer",
+    title: "Full Stack Developer",
     icon: web,
   },
   {
-    title: "Web Developer",
-    icon: mobile,
-  },
-  {
-    title: "Front End Developer",
+    title: "Backend Developer",
     icon: backend,
   },
   {
-    title: "UI Designer",
+    title: "Frontend Developer",
+    icon: mobile,
+  },
+  {
+    title: "UI/UX Designer",
     icon: creator,
   },
 ];
 
 const technologies = [
-  {
-    name: "HTML 5",
-    icon: html,
-  },
-  {
-    name: "CSS 3",
-    icon: css,
-  },
   {
     name: "JavaScript",
     icon: javascript,
@@ -80,14 +72,6 @@ const technologies = [
     icon: reactjs,
   },
   {
-    name: "Redux Toolkit",
-    icon: redux,
-  },
-  {
-    name: "Tailwind CSS",
-    icon: tailwind,
-  },
-  {
     name: "Node JS",
     icon: nodejs,
   },
@@ -96,8 +80,28 @@ const technologies = [
     icon: mongodb,
   },
   {
+    name: "HTML 5",
+    icon: html,
+  },
+  {
+    name: "CSS 3",
+    icon: css,
+  },
+  {
+    name: "Tailwind CSS",
+    icon: tailwind,
+  },
+  {
+    name: "Redux Toolkit",
+    icon: redux,
+  },
+  {
     name: "Three JS",
     icon: threejs,
+  },
+  {
+    name: "docker",
+    icon: docker,
   },
   {
     name: "git",
@@ -106,10 +110,6 @@ const technologies = [
   {
     name: "figma",
     icon: figma,
-  },
-  {
-    name: "docker",
-    icon: docker,
   },
 ];
 
