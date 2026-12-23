@@ -17,13 +17,12 @@ import {
   docker,
   threejs,
 } from "../assets";
-import fbshot from "../assets/fbshot.png"
-import tyke from "../assets/tyke.png"
-import futor from "../assets/futor.png"
-import tmm from "../assets/tmm.jpeg"
-import ecom from "../assets/ecom-shot.png"
-import fitapp from "../assets/fitshot.png"
-
+import fbshot from "../assets/fbshot.png";
+import tyke from "../assets/tyke.png";
+import futor from "../assets/futor.png";
+import tmm from "../assets/tmm.jpeg";
+import ecom from "../assets/ecom-shot.png";
+import fitapp from "../assets/fitshot.png";
 
 export const navLinks = [
   {
@@ -116,6 +115,39 @@ const technologies = [
 
 const experiences = [
   {
+    title: "SDE II",
+    company_name: "Hindustan Times - Digital",
+    icon: tyke,
+    iconBg: "#383E56",
+    date: "Nov 2021 - Present ",
+    points: [
+      "Developed the User Interface of web applications like www.tykeinvest.com, www.tyke.pe & many more using Remix.js(the framework of React.js), Typescript, Html, CSS, and Figma from marketing pages to the dashboard & other internal tools for the teams like admins & finance using React with Material UI.",
+      "Implementing responsive design and ensuring cross-browser compatibility.",
+      "Developed email templates for all the products & integrated other third-party tools for marketing, tracking user behavior & optimized the app accordingly.",
+      "Collaborated with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
+      "Collaborated with the design team & developed our own design system for the various products using Storybook, React.js & typescript.Built, tested and deployed scalable web application",
+      "Built and owned a scalable credit score platform for Livemint.com, improving user experience, trust, and data-driven financial decision-making for millions of users.",
+      "Developed reusable budget and financial planning components, streamlining personal finance workflows and enhancing overall product usability.",
+      "Optimized frontend performance and UI quality, consistently achieving strong Lighthouse scores and improving page load times, engagement, and retention.",
+      "Designed and implemented a custom Ads Manager system enabling flexible ad creation, targeting, and management across multiple properties, including HindustanTimes.com.",
+    ],
+  },
+  {
+    title: "Full Stack Developer",
+    company_name: "Varite Inc",
+    icon: backend,
+    iconBg: "#383E56",
+    date: "05/2026 – Present",
+    location: "Gurugram",
+    points: [
+      "Developed procurement software tailored for major pharmaceutical companies, enhancing operational efficiency and compliance.",
+      "Utilized React.js for creating dynamic user interfaces, ensuring a seamless user experience.",
+      "Implemented backend solutions using Python and FastAPI, contributing to robust system architecture.",
+      "Collaborated with cross-functional teams to deliver high-quality software solutions on time and within budget.",
+    ],
+  },
+
+  {
     title: "Frontend Developer",
     company_name: "Tyke Invest",
     icon: tyke,
@@ -138,7 +170,7 @@ const experiences = [
     points: [
       "Worked upon designing the User Interface for the applications using Adobe XD & Figma.",
       "I have also experience in developing the designed UI using Angular 8.",
-      "I got an opportunity to design and develop a whole application from scratch. It had many functionalities and a user-friendly front end for users to interact with."
+      "I got an opportunity to design and develop a whole application from scratch. It had many functionalities and a user-friendly front end for users to interact with.",
     ],
   },
   {
@@ -151,8 +183,7 @@ const experiences = [
       "I have developed the website www.houseoftmm.com for the company itself & some websites for their clients.",
       "Did SEO, SEM, SMO, for that website, Run Facebook Ads & Online promotions of the brand.",
       "Provided support for website maintenance, Content updation on the website, Video editing, Social media accounts handling,",
-      "Created Posts for social media content marketing."
-
+      "Created Posts for social media content marketing.",
     ],
   },
 ];
