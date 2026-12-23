@@ -21,6 +21,7 @@ import fbshot from "../assets/fbshot.png";
 import tyke from "../assets/tyke.png";
 import futor from "../assets/futor.png";
 import tmm from "../assets/tmm.jpeg";
+import varite from "../assets/varite.jpg";
 import ecom from "../assets/ecom-shot.png";
 import fitapp from "../assets/fitshot.png";
 
@@ -117,7 +118,7 @@ const experiences = [
   {
     title: "Full Stack Developer",
     company_name: "Varite Inc",
-    icon: backend,
+    icon: varite,
     iconBg: "#383E56",
     date: "05/2026 – Present",
     location: "Gurugram",
